@@ -1,0 +1,95 @@
+[2026-05-25T14:18:22] === DÉMARRAGE ORCHESTRATEUR IoT-KAFKA ===
+[2026-05-25T14:18:22] Projet : D:\AMINE2\COURS FAC\travaux\javaaprojj\iot-kafka-python
+[2026-05-25T14:18:22] Données : D:\AMINE2\COURS FAC\travaux\javaaprojj\iot-kafka-python\data.jsonl
+[2026-05-25T14:18:22] Lignes à envoyer : 32
+[2026-05-25T14:18:22] === SCAN RÉSEAU LOCAL ===
+[2026-05-25T14:18:22] ARP — hôtes connus : 172.20.10.1, 172.20.10.15, 172.20.10.2, 172.20.10.4, 172.20.10.6, 192.168.230.254, 192.168.78.254
+[2026-05-25T14:18:23]   - 172.20.10.1 (ARP, Kafka:9092 non)
+[2026-05-25T14:18:23]   - 172.20.10.15 (ARP, Kafka:9092 non)
+[2026-05-25T14:18:23]   - 172.20.10.2 (ARP, Kafka:9092 OUI)
+[2026-05-25T14:18:23]   - 172.20.10.4 (ARP, Kafka:9092 non)
+[2026-05-25T14:18:24]   - 172.20.10.6 (ARP, Kafka:9092 non)
+[2026-05-25T14:18:24]   - 192.168.230.254 (ARP, Kafka:9092 non)
+[2026-05-25T14:18:25]   - 192.168.78.254 (ARP, Kafka:9092 non)
+[2026-05-25T14:18:25] Sous-réseau : 172.20.10.0/24
+[2026-05-25T14:18:27] Appareils joignables trouvés : 8
+[2026-05-25T14:18:27]   - 172.20.10.1 (Kafka:9092 non)
+[2026-05-25T14:18:27]   - 172.20.10.15 (Kafka:9092 non)
+[2026-05-25T14:18:27]   - 172.20.10.2 (Kafka:9092 OUI)
+[2026-05-25T14:18:27]   - 172.20.10.3 (Kafka:9092 OUI)
+[2026-05-25T14:18:27]   - 172.20.10.4 (Kafka:9092 non)
+[2026-05-25T14:18:27]   - 172.20.10.6 (Kafka:9092 non)
+[2026-05-25T14:18:27]   - 192.168.230.254 (Kafka:9092 non)
+[2026-05-25T14:18:27]   - 192.168.78.254 (Kafka:9092 non)
+[2026-05-25T14:18:27] Bootstrap Kafka (env) : localhost:9092
+[2026-05-25T14:18:27] === ENVOI KAFKA (retry jusqu'au succès) ===
+[2026-05-25T14:18:27] Tentative #1 — connexion à localhost:9092
+[2026-05-25T14:18:27] Message envoyé (1/32) : {"capteurId":"PARK-40","timestamp":1779655451663,"occupee":false,"temperature":29.61854452930091}
+[2026-05-25T14:18:27] Message envoyé (2/32) : {"capteurId":"PARK-1","timestamp":1779655721871,"occupee":true,"temperature":24.2912508956939}
+[2026-05-25T14:18:27] Message envoyé (3/32) : {"capteurId":"PARK-2","timestamp":1779655725472,"occupee":true,"temperature":22.784200391330316}
+[2026-05-25T14:18:27] Message envoyé (4/32) : {"capteurId":"PARK-3","timestamp":1779655727476,"occupee":true,"temperature":20.145077932585302}
+[2026-05-25T14:18:27] Message envoyé (5/32) : {"capteurId":"PARK-4","timestamp":1779655729478,"occupee":false,"temperature":30.43506896024838}
+[2026-05-25T14:18:27] Message envoyé (6/32) : {"capteurId":"PARK-5","timestamp":1779655731480,"occupee":true,"temperature":23.569003876194635}
+[2026-05-25T14:18:27] Message envoyé (7/32) : {"capteurId":"PARK-6","timestamp":1779655733482,"occupee":true,"temperature":24.808018250100133}
+[2026-05-25T14:18:28] Message envoyé (8/32) : {"capteurId":"PARK-7","timestamp":1779655735486,"occupee":true,"temperature":26.417060792160072}
+[2026-05-25T14:18:28] Message envoyé (9/32) : {"capteurId":"PARK-8","timestamp":1779655737498,"occupee":true,"temperature":32.372813615909166}
+[2026-05-25T14:18:28] Message envoyé (10/32) : {"capteurId":"PARK-9","timestamp":1779655739500,"occupee":false,"temperature":21.5136071945788}
+[2026-05-25T14:18:28] Message envoyé (11/32) : {"capteurId":"PARK-10","timestamp":1779655741503,"occupee":true,"temperature":24.480525062772607}
+[2026-05-25T14:18:28] Message envoyé (12/32) : {"capteurId":"PARK-11","timestamp":1779655743508,"occupee":false,"temperature":24.44160297760997}
+[2026-05-25T14:18:28] Message envoyé (13/32) : {"capteurId":"PARK-12","timestamp":1779655745519,"occupee":false,"temperature":30.118068146707238}
+[2026-05-25T14:18:28] Message envoyé (14/32) : {"capteurId":"PARK-13","timestamp":1779655747524,"occupee":false,"temperature":31.317916526228252}
+[2026-05-25T14:18:28] Message envoyé (15/32) : {"capteurId":"PARK-14","timestamp":1779655749527,"occupee":false,"temperature":27.374203867001583}
+[2026-05-25T14:18:28] Message envoyé (16/32) : {"capteurId":"PARK-15","timestamp":1779655751529,"occupee":false,"temperature":27.92947309318781}
+[2026-05-25T14:18:28] Message envoyé (17/32) : {"capteurId":"PARK-16","timestamp":1779655753532,"occupee":false,"temperature":20.03590908080349}
+[2026-05-25T14:18:28] Message envoyé (18/32) : {"capteurId":"PARK-17","timestamp":1779655755534,"occupee":false,"temperature":27.77618977961067}
+[2026-05-25T14:18:28] Message envoyé (19/32) : {"capteurId":"PARK-18","timestamp":1779655757538,"occupee":false,"temperature":20.004977957111613}
+[2026-05-25T14:18:28] Message envoyé (20/32) : {"capteurId":"PARK-19","timestamp":1779655759542,"occupee":false,"temperature":34.47495824997922}
+[2026-05-25T14:18:28] Message envoyé (21/32) : {"capteurId":"PARK-20","timestamp":1779655761544,"occupee":true,"temperature":25.29526860913979}
+[2026-05-25T14:18:28] Message envoyé (22/32) : {"capteurId":"PARK-21","timestamp":1779655763550,"occupee":false,"temperature":21.5154057835154}
+[2026-05-25T14:18:28] Message envoyé (23/32) : {"capteurId":"PARK-22","timestamp":1779655765558,"occupee":false,"temperature":25.544656828242204}
+[2026-05-25T14:18:28] Message envoyé (24/32) : {"capteurId":"PARK-23","timestamp":1779655767563,"occupee":false,"temperature":31.52722575075945}
+[2026-05-25T14:18:28] Message envoyé (25/32) : {"capteurId":"PARK-24","timestamp":1779655769570,"occupee":false,"temperature":28.024725512629125}
+[2026-05-25T14:18:28] Message envoyé (26/32) : {"capteurId":"PARK-25","timestamp":1779655771601,"occupee":true,"temperature":24.252931667818064}
+[2026-05-25T14:18:28] Message envoyé (27/32) : {"capteurId":"PARK-26","timestamp":1779655773638,"occupee":false,"temperature":34.37452366587856}
+[2026-05-25T14:18:28] Message envoyé (28/32) : {"capteurId":"PARK-27","timestamp":1779655775662,"occupee":true,"temperature":21.84641137940548}
+[2026-05-25T14:18:28] Message envoyé (29/32) : {"capteurId":"PARK-28","timestamp":1779655777671,"occupee":true,"temperature":31.416824502855768}
+[2026-05-25T14:18:28] Message envoyé (30/32) : {"capteurId":"PARK-29","timestamp":1779655779695,"occupee":true,"temperature":23.164509260319594}
+[2026-05-25T14:18:28] Message envoyé (31/32) : {"capteurId":"PARK-30","timestamp":1779655781699,"occupee":true,"temperature":34.08110671475448}
+[2026-05-25T14:18:28] Message envoyé (32/32) : {"capteurId":"PARK-31","timestamp":1779655783710,"occupee":false,"temperature":21.351270178335277}
+[2026-05-25T14:18:28] SUCCÈS : 32 messages publiés sur le topic 'parking-sensors'
+[2026-05-25T14:18:28] === CONSOMMATION KAFKA (réception par les abonnés du réseau) ===
+[2026-05-25T14:18:31] Message reçu (partition 0) : ping
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-40","timestamp":1779655451663,"occupee":false,"temperature":29.61854452930091}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-1","timestamp":1779655721871,"occupee":true,"temperature":24.2912508956939}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-2","timestamp":1779655725472,"occupee":true,"temperature":22.784200391330316}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-3","timestamp":1779655727476,"occupee":true,"temperature":20.145077932585302}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-4","timestamp":1779655729478,"occupee":false,"temperature":30.43506896024838}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-5","timestamp":1779655731480,"occupee":true,"temperature":23.569003876194635}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-6","timestamp":1779655733482,"occupee":true,"temperature":24.808018250100133}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-7","timestamp":1779655735486,"occupee":true,"temperature":26.417060792160072}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-8","timestamp":1779655737498,"occupee":true,"temperature":32.372813615909166}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-9","timestamp":1779655739500,"occupee":false,"temperature":21.5136071945788}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-10","timestamp":1779655741503,"occupee":true,"temperature":24.480525062772607}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-11","timestamp":1779655743508,"occupee":false,"temperature":24.44160297760997}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-12","timestamp":1779655745519,"occupee":false,"temperature":30.118068146707238}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-13","timestamp":1779655747524,"occupee":false,"temperature":31.317916526228252}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-14","timestamp":1779655749527,"occupee":false,"temperature":27.374203867001583}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-15","timestamp":1779655751529,"occupee":false,"temperature":27.92947309318781}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-16","timestamp":1779655753532,"occupee":false,"temperature":20.03590908080349}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-17","timestamp":1779655755534,"occupee":false,"temperature":27.77618977961067}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-18","timestamp":1779655757538,"occupee":false,"temperature":20.004977957111613}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-19","timestamp":1779655759542,"occupee":false,"temperature":34.47495824997922}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-20","timestamp":1779655761544,"occupee":true,"temperature":25.29526860913979}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-21","timestamp":1779655763550,"occupee":false,"temperature":21.5154057835154}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-22","timestamp":1779655765558,"occupee":false,"temperature":25.544656828242204}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-23","timestamp":1779655767563,"occupee":false,"temperature":31.52722575075945}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-24","timestamp":1779655769570,"occupee":false,"temperature":28.024725512629125}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-25","timestamp":1779655771601,"occupee":true,"temperature":24.252931667818064}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-26","timestamp":1779655773638,"occupee":false,"temperature":34.37452366587856}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-27","timestamp":1779655775662,"occupee":true,"temperature":21.84641137940548}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-28","timestamp":1779655777671,"occupee":true,"temperature":31.416824502855768}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-29","timestamp":1779655779695,"occupee":true,"temperature":23.164509260319594}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-30","timestamp":1779655781699,"occupee":true,"temperature":34.08110671475448}
+[2026-05-25T14:18:31] Message reçu (partition 0) : {"capteurId":"PARK-31","timestamp":1779655783710,"occupee":false,"temperature":21.351270178335277}
+[2026-05-25T14:19:01] Total messages reçus pendant la fenêtre : 33
+[2026-05-25T14:19:01] === FIN — rapport enregistré dans run_report.txt ===
